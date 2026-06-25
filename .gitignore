@@ -1,0 +1,17 @@
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Inno Setup output
+installer_output/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
